@@ -1,1 +1,1 @@
-{"available":true,"reason":null,"model":"claude-sonnet-5-5","cumleler":[],"kelime":0,"silinen":1,"silinen_nedenler":["bulgu kimliği yok veya tanınmıyor: Taranan kurallar bulgu üretmedi."],"generated_at":"2026-12-25T11:17:18","cached":false}
+{"available":false,"reason":"Taranan kurallar bu hastada bulgu üretmedi; anlatılacak bulgu yok","model":null,"cumleler":[],"kelime":0,"silinen":0,"silinen_nedenler":[],"generated_at":null,"cached":false}
